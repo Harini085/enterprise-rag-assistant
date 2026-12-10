@@ -1,0 +1,25 @@
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE settings
+.vscode/
+
+# Private documents
+private_docs/
+
+# Operating system files
+.DS_Store
+Thumbs.db

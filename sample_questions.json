@@ -1,0 +1,12 @@
+[
+  {
+    "question": "How many annual leave days are allowed?",
+    "source": "sample_policy.pdf",
+    "page": 1
+  },
+  {
+    "question": "What is the minimum password length?",
+    "source": "sample_policy.pdf",
+    "page": 2
+  }
+]
